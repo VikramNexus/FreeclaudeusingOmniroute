@@ -47,7 +47,7 @@ Open **PowerShell** (Search "PowerShell" in Start Menu) and run:
 
 ```powershell
 # Create folder and clone repository
-git clone https://github.com/VikramNexus/omniroute.git C:\omniroute
+git clone https://github.com/VikramNexus/FreeclaudeusingOmniroute.git C:\omniroute
 Set-Location -Path "C:\omniroute"
 ```
 
