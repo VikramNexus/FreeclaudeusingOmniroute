@@ -47,7 +47,7 @@ Open **PowerShell** (Search "PowerShell" in Start Menu) and run:
 
 ```powershell
 # Create folder and clone repository
-git clone https://github.com/your-username/omniroute.git C:\omniroute
+git clone https://github.com/VikramNexus/omniroute.git C:\omniroute
 Set-Location -Path "C:\omniroute"
 ```
 
@@ -257,6 +257,6 @@ Write-Host "🎉 Desktop Shortcut 'OmniRoute Control Center' created successfull
 ---
 
 <p align="center">
-  <b>Built with ❤️ for AI Developers</b> • <a href="https://github.com/your-username/omniroute">GitHub Repository</a>
+  <b>Built with ❤️ for AI Developers</b> • <a href="https://github.com/VikramNexus/omniroute">GitHub Repository</a>
 </p>
 
